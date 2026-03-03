@@ -3,7 +3,7 @@
 
 <p align="left"> <a href="https://twitter.com/kaveyjoe" target="blank"><img src="https://img.shields.io/twitter/follow/kaveyjoe?logo=twitter&style=for-the-badge" alt="kaveyjoe" /></a> </p>
 
-I'm Kaveyjoe, a Smart Contract Auditor with a passion for blockchain technology and a background in Civil Engineering studies. Additionally, I am the Founder of BugYatri, a platform dedicated to promoting bounties in the Web community. 
+I am Kaveyjoe, a Smart Contract Auditor with a passion for blockchain technology and a background in Civil Engineering studies. Additionally, I am the Founder of BugYatri, a platform dedicated to promoting bounties in the Web community. 
 
 - 🔭 I’m 
 
