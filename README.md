@@ -5,9 +5,9 @@
 
 I am Kaveyjoe, a Smart Contract Auditor with a passion for blockchain technology and a background in Civil Engineering studies. Additionally, I am the Founder of BugYatri, a platform dedicated to promoting bounties in the Web community. 
 
-- 🔭 I’m 
 
-- 🌱 I’m currently learning **Solidity, Rust**
+
+- 🌱 currently learning **Solidity, Rust**
 
 - 📫 Reach me on: **Web3.kaveyjoe@gmail.com**
 
