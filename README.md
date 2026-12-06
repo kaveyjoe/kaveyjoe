@@ -1,18 +1,16 @@
 <!-- ============================================================
   @kaveyjoe — Bibek Kandel
   Smart Contract Auditor · Bug Bounty Hunter · Security Researcher
-  Go (Golang) Specialist · Founder, NIRVQ & SUIZERO
+  Founder, NIRVQ & SUIZERO
   ============================================================ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02080D,55:0f2a2e,100:0d9488&height=170&section=header&animation=fadeIn" alt="" width="100%" />
-
-<img src="https://avatars.githubusercontent.com/u/140043903?v=4" alt="Bibek Kandel" width="130" height="130" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02080D,55:0f2a2e,100:0d9488&height=170&section=header&animation=twinkling" alt="" width="100%" />
 
 # Bibek Kandel
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=680&lines=Smart+Contract+Auditor;Bug+Bounty+Hunter;Security+Researcher;Go+%28Golang%29+Specialist;Cybersecurity+%26+Quantum+Security;Founder+%7C+NIRVQ+%26+SUIZERO" alt="Smart Contract Auditor · Bug Bounty Hunter · Security Researcher · Go Specialist" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=680&lines=Smart+Contract+Auditor;Bug+Bounty+Hunter;Security+Researcher;Cybersecurity+%26+Quantum+Security;Founder+%7C+NIRVQ+%26+SUIZERO" alt="Smart Contract Auditor · Bug Bounty Hunter · Security Researcher" />
 
 **@kaveyjoe · Nepal**
 
@@ -31,6 +29,8 @@
 > I audit smart contracts, hunt live bugs, and build security tooling —
 > with a focus on the findings that actually matter.
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2DD4BF&center=true&vCenter=true&width=620&lines=Auditing+smart+contracts...;Hunting+live+bugs...;Building+NIRVQ...;Securing+the+quantum+future..." alt="Auditing smart contracts... Hunting live bugs... Building NIRVQ..." />
+
 </div>
 
 ---
@@ -45,9 +45,9 @@ Smart contract auditor, bug bounty hunter, and security researcher
 working from Nepal — into cybersecurity, quantum security, and
 whatever else breaks in interesting ways.
 
-**Specialized in Go (Golang)** — for backend systems, security
-tooling, and high-performance services — alongside Solidity and
-Rust, with Sui Move tooling and Clarity review work.
+I also work in Go (Golang) for backend systems and security
+tooling, alongside Solidity and Rust, with Sui Move tooling
+and Clarity review work.
 
 My focus is the findings that actually matter: direct theft,
 permanent freezing of funds, and insolvency.
@@ -61,7 +61,6 @@ permanent freezing of funds, and insolvency.
 |---|---|
 | 📍 **Location** | Nepal 🇳🇵 |
 | 🎯 **Focus** | Smart contracts · Bug bounties · Cybersecurity · Quantum security |
-| 💻 **Speciality** | **Go (Golang)** |
 | 🚀 **Building** | [NIRVQ](https://nirvqhq.github.io/nirvq-website/) |
 | 🏗️ **Also founder of** | [SUIZERO](https://suizero.xyz) |
 | 🤝 **Open to** | Security reviews & audits |
@@ -94,10 +93,9 @@ the bugs that matter before someone else does.
 <tr>
 <td width="50%" valign="top">
 
-#### 🐹 Go (Golang) — Speciality
+#### 🐹 Go (Golang)
 Backend systems, security tooling, and high-performance
-services in Go. The language I reach for when something
-needs to be fast, concurrent, and reliable.
+services in Go — fast, concurrent, and reliable.
 
 </td>
 <td width="50%" valign="top">
@@ -151,7 +149,7 @@ Seal data once and prove it secret for **30+ years**.
 A three-input combiner — **ML-KEM-768 + HQC-192 + a symmetric anchor** —
 so a single algorithm break is designed to be an event, not a breach.
 
-**Seal · Re-wrap · Verify · Burn**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2DD4BF&center=true&vCenter=true&width=520&lines=Seal;Re-wrap;Verify;Burn" alt="Seal · Re-wrap · Verify · Burn" />
 
 [![Website](https://img.shields.io/badge/Website-nirvqhq.github.io-2c5364?style=flat-square&logo=google-chrome&logoColor=white)](https://nirvqhq.github.io/nirvq-website/)
 [![GitHub](https://img.shields.io/badge/GitHub-%40nirvqHQ-0f2027?style=flat-square&logo=github&logoColor=white)](https://github.com/nirvqHQ)
@@ -225,10 +223,8 @@ Certifications in Solidity & Rust Smart Contract Security
 
 <br />
 
-*Open to security reviews, competitive audits, and collaborations*
-*on post-quantum and Sui Move security.*
-*If you have a codebase, I would rather test it than talk about it.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2DD4BF&center=true&vCenter=true&width=640&lines=Open+to+security+reviews...;Open+to+competitive+audits...;Open+to+post-quantum+collaborations...;If+you+have+a+codebase,+let%27s+talk." alt="Open to security reviews, competitive audits, and collaborations" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02080D,55:0f2a2e,100:0d9488&height=120&section=footer" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02080D,55:0f2a2e,100:0d9488&height=120&section=footer&animation=twinkling" alt="" width="100%" />
