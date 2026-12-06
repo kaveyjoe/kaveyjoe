@@ -33,7 +33,7 @@
 
 </div>
 
-![Bug hunt — animated, a bug walking across the page while a search bar hunts it](bug-hunt.svg)
+![Bug hunt — animated, a bug walking across the page while a search bar hunts it](bug-hunt.gif)
 
 
 ---
