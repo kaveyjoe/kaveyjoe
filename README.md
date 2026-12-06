@@ -10,7 +10,7 @@
 
 # Bibek Kandel
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=640&lines=Smart+Contract+Auditor;Security+Researcher;Founder+%7C+NIRVQ+%26+SUIZERO;Proof+First.+Severity+Honestly." alt="Smart Contract Auditor · Security Researcher · Founder, NIRVQ & SUIZERO" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=640&lines=Smart+Contract+Auditor;Bug+Bounty+Hunter;Security+Researcher;Cybersecurity+%26+Quantum+Security;Founder+%7C+NIRVQ+%26+SUIZERO;Proof+First.+Severity+Honestly." alt="Smart Contract Auditor · Bug Bounty Hunter · Security Researcher · Cybersecurity · Quantum Security · Founder, NIRVQ & SUIZERO" />
 
 **@kaveyjoe — Nepal**
 
@@ -38,10 +38,12 @@
 
 ### About
 
-Smart contract auditor and security researcher working from Nepal.
-My work is in Solidity and Rust, with Sui Move tooling and Clarity
-review work — focused on the findings that actually matter:
-direct theft, permanent freezing of funds, and insolvency.
+Smart contract auditor, bug bounty hunter, and security researcher
+working from Nepal — into cybersecurity, quantum security, and
+whatever else breaks in interesting ways. My work is in Solidity
+and Rust, with Sui Move tooling and Clarity review work — focused
+on the findings that actually matter: direct theft, permanent
+freezing of funds, and insolvency.
 
 I don't inflate results. If a lead dies on testing, it is dropped
 and the downgrade is stated plainly.
@@ -54,9 +56,9 @@ and the downgrade is stated plainly.
 | | |
 |---|---|
 | **Location** | Nepal 🇳🇵 |
-| **Focus** | Smart contract security |
-| **Building** | NIRVQ |
-| **Also founder of** | SUIZERO |
+| **Focus** | Smart contracts · Bug bounties · Cybersecurity · Quantum security |
+| **Building** | [NIRVQ](https://nirvqhq.github.io/nirvq-website/) |
+| **Also founder of** | [SUIZERO](https://suizero.xyz) |
 | **Open to** | Security reviews & audits |
 
 </td>
@@ -101,6 +103,24 @@ objects, capabilities, and shared state.
 Building **NIRVQ** — data sealing for data that must
 stay secret for decades, not just until the next
 algorithm breaks.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎯 Bug Bounty Hunting
+Hunting live systems, not just audit reports — finding
+the bugs that matter before someone else does, and
+proving them with a working exploit, not a theory.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🛡️ Cybersecurity & Quantum
+Cybersecurity end to end, and quantum security in
+particular — what breaks when quantum computing arrives,
+and how to build systems that survive it.
 
 </td>
 </tr>
@@ -178,13 +198,20 @@ Certifications in Solidity & Rust Smart Contract Security
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kaveyjoe&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=2dd4bf&icon_color=2dd4bf&text_color=c9d1d9" alt="GitHub stats" width="49%" />
-<img src="https://streak-stats.demolab.com?user=kaveyjoe&theme=dark&hide_border=true&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf" alt="GitHub streak" width="49%" />
+**16 public repos · 25 followers · on GitHub since July 2023 · Nepal**
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaveyjoe&layout=compact&theme=tokyonight&hide_border=true&title_color=2dd4bf&text_color=c9d1d9" alt="Top languages" width="49%" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kaveyjoe&theme=react-dark&hide_border=true&area=true&color=2dd4bf&line=2dd4bf&point=2dd4bf" alt="Contribution activity" width="49%" />
+</div>
 
-*On GitHub since July 2023 · Nepal*
+| | |
+|---|---|
+| ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kaveyjoe&theme=tokyonight) | ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kaveyjoe&theme=tokyonight) |
+| ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kaveyjoe&theme=tokyonight) | ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kaveyjoe&theme=tokyonight) |
+
+<div align="center">
+
+![](https://streak-stats.demolab.com?user=kaveyjoe&theme=dark&hide_border=true&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf)
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kaveyjoe&theme=tokyonight&utcOffset=5.75)
 
 </div>
 
