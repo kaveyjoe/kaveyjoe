@@ -223,7 +223,8 @@ Certifications in Solidity & Rust Smart Contract Security
 
 [![HackenProof — Verified Security Researcher, KYC verified](https://img.shields.io/badge/HackenProof-Verified_Security_Researcher,_KYC_verified-00b3a4?style=for-the-badge&logo=hackthebox&logoColor=white)](https://hackenproof.com/hackers/KAVEYJOE)
 
-[Code4rena](https://code4rena.com/@kaveyjoe)
+[![Sherlock](https://img.shields.io/badge/Sherlock-7C3AED?style=for-the-badge&logo=sherlock&logoColor=white)](https://audits.sherlock.xyz/watson/kaveyjoe)
+[![Code4rena](https://img.shields.io/badge/Code4rena-111111?style=for-the-badge&logo=code4rena&logoColor=white)](https://code4rena.com/@kaveyjoe)
 
 </div>
 
