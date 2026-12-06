@@ -1,33 +1,223 @@
-<h1 align="center">Hi 👋, I'm Kaveyjoe</h1>
-<h3 align="center">Smart Contract Auditor | Blockchain Enthusiast | Civil Engineer</h3>
+<!-- ============================================================
+  @kaveyjoe — Bibek Kandel
+  Smart Contract Auditor · Security Researcher
+  Founder, NIRVQ & SUIZERO
+  ============================================================ -->
 
-<p align="left"> <a href="https://twitter.com/kaveyjoe" target="blank"><img src="https://img.shields.io/twitter/follow/kaveyjoe?logo=twitter&style=for-the-badge" alt="kaveyjoe" /></a> </p>
+<div align="center">
 
-I am Kaveyjoe, a Smart Contract Auditor with a passion for blockchain technology and a background in Civil Engineering studies. Additionally, I am the Founder of BugYatri, a platform dedicated to promoting bounties in the Web community. 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02080D,55:0f2a2e,100:0d9488&height=180&section=header&animation=fadeIn" alt="" width="100%" />
 
+# Bibek Kandel
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=640&lines=Smart+Contract+Auditor;Security+Researcher;Founder+%7C+NIRVQ+%26+SUIZERO;Proof+First.+Severity+Honestly." alt="Smart Contract Auditor · Security Researcher · Founder, NIRVQ & SUIZERO" />
 
-- 🌱 currently learning **Solidity, Rust**
+**@kaveyjoe — Nepal**
 
-- 📫 Reach me on: **Web3.kaveyjoe@gmail.com**
+[![GitHub followers](https://img.shields.io/github/followers/kaveyjoe?style=flat-square&logo=github&logoColor=white&color=0f2027)](https://github.com/kaveyjoe)
+[![X](https://img.shields.io/badge/X-%40kaveyjoe-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/kaveyjoe)
+[![HackenProof](https://img.shields.io/badge/HackenProof-Verified_Researcher-00b3a4?style=flat-square&logo=hackthebox&logoColor=white)](https://hackenproof.com/hackers/KAVEYJOE)
+[![Email](https://img.shields.io/badge/Email-web3.kaveyjoe%40gmail.com-6e5494?style=flat-square&logo=gmail&logoColor=white)](mailto:web3.kaveyjoe@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=kaveyjoe&color=2dd4bf&style=flat-square)
 
-## Education & Certifications
--
-- Relevant certifications in Solidity & Rust  Smart Contract Security
+</div>
 
-### Interests & Projects
-- Passionate Web3 & Blockchain Enthusiast
-- Always eager to explore new tools, libraries, and frameworks
-- Actively investigating potential applications of Blockchain in Civil Engineering 🌉
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/kaveyjoe" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="kaveyjoe" height="30" width="40" /></a>
-<a href="https://instagram.com/kaveyjoe" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kaveyjoe" height="30" width="40" /></a>
-</p>
+<div align="center">
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> </p>
+> I audit smart contracts and build security tooling — and I prove findings
+> instead of asserting them: fork and simnet tests, exact measurements,
+> and honest severity.
 
+</div>
 
+<table>
+<tr>
+<td width="60%" valign="top">
 
+### About
+
+Smart contract auditor and security researcher working from Nepal.
+My work is in Solidity and Rust, with Sui Move tooling and Clarity
+review work — focused on the findings that actually matter:
+direct theft, permanent freezing of funds, and insolvency.
+
+I don't inflate results. If a lead dies on testing, it is dropped
+and the downgrade is stated plainly.
+
+</td>
+<td width="40%" valign="top">
+
+### Quick Facts
+
+| | |
+|---|---|
+| **Location** | Nepal 🇳🇵 |
+| **Focus** | Smart contract security |
+| **Building** | NIRVQ |
+| **Also founder of** | SUIZERO |
+| **Open to** | Security reviews & audits |
+
+</td>
+</tr>
+</table>
+
+---
+
+## Focus
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔐 Smart Contract Audits
+Solidity & Rust reviews — reentrancy, access control,
+arithmetic, and protocol logic, tested on fork and simnet
+before anything is called a finding.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🏆 Competitive Audits
+HackenProof verified researcher, competing where
+findings are graded in public and severity is decided
+by evidence, not by reading alone.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛠️ Security Tooling
+Static analysis for chains where the usual EVM scanners
+don't fit — built for Sui Move, where the model is
+objects, capabilities, and shared state.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔮 Post-Quantum Security
+Building **NIRVQ** — data sealing for data that must
+stay secret for decades, not just until the next
+algorithm breaks.
+
+</td>
+</tr>
+</table>
+
+---
+
+## Featured — NIRVQ
+
+<div align="center">
+
+<img src="https://nirvqhq.github.io/nirvq-website/assets/logo.png" alt="NIRVQ" width="170" />
+
+### Post-Quantum Data Sealing
+
+**Author & Founder**
+
+Seal data once and prove it secret for **30+ years**.
+
+</div>
+
+<div align="center">
+
+![ML-KEM-768](https://img.shields.io/badge/ML--KEM--768-0d9488?style=for-the-badge)
+![HQC-192](https://img.shields.io/badge/HQC--192-0f2027?style=for-the-badge)
+![Symmetric Anchor](https://img.shields.io/badge/Symmetric_Anchor-2c5364?style=for-the-badge)
+![HKDF-SHA-384](https://img.shields.io/badge/HKDF--SHA--384-0f2027?style=for-the-badge)
+
+</div>
+
+<div align="center">
+
+A three-input combiner — **ML-KEM-768 + HQC-192 + a symmetric anchor** —
+so a single algorithm break is designed to be an event, not a breach.
+
+**Seal · Re-wrap · Verify · Burn**
+
+[![Website](https://img.shields.io/badge/Website-nirvqhq.github.io-2c5364?style=flat-square&logo=google-chrome&logoColor=white)](https://nirvqhq.github.io/nirvq-website/)
+[![GitHub](https://img.shields.io/badge/GitHub-%40nirvqHQ-0f2027?style=flat-square&logo=github&logoColor=white)](https://github.com/nirvqHQ)
+
+> Status, honestly: pre-revenue, Phase 1 (R&D). Independent review and
+> production readiness are still open — that is the work, not a claim.
+
+</div>
+
+---
+
+## How I Work
+
+| | |
+|---|---|
+| **Reproduce** | A candidate is not a finding until a fork or simnet test shows it — with exact numbers. |
+| **Measure** | Overcharge, excess seized, LTV, coverage — stated as measured, not estimated. |
+| **Grade honestly** | Critical means direct theft, permanent freezing, or insolvency. |
+| **Don't inflate** | No invented traction, customers, revenue, or readiness. Gaps are named as gaps. |
+
+---
+
+## Stack
+
+<div align="center">
+
+[![Skills](https://skillicons.dev/icons?i=solidity,rust,python,js,github,git,linux&theme=dark)](https://skillicons.dev)
+
+**Solidity · Rust · Move (Sui) · Python · JavaScript**
+
+Reviewed: Clarity (Stacks) · Background: Civil Engineering ·
+Certifications in Solidity & Rust Smart Contract Security
+
+</div>
+
+---
+
+## GitHub
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=kaveyjoe&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=2dd4bf&icon_color=2dd4bf&text_color=c9d1d9" alt="GitHub stats" width="49%" />
+<img src="https://streak-stats.demolab.com?user=kaveyjoe&theme=dark&hide_border=true&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf" alt="GitHub streak" width="49%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaveyjoe&layout=compact&theme=tokyonight&hide_border=true&title_color=2dd4bf&text_color=c9d1d9" alt="Top languages" width="49%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kaveyjoe&theme=react-dark&hide_border=true&area=true&color=2dd4bf&line=2dd4bf&point=2dd4bf" alt="Contribution activity" width="49%" />
+
+*On GitHub since July 2023 · Nepal*
+
+</div>
+
+---
+
+## Security Profiles
+
+<div align="center">
+
+[![HackenProof — Verified Security Researcher, KYC verified](https://img.shields.io/badge/HackenProof-Verified_Security_Researcher,_KYC_verified-00b3a4?style=for-the-badge&logo=hackthebox&logoColor=white)](https://hackenproof.com/hackers/KAVEYJOE)
+
+[Code4rena](https://code4rena.com/@kaveyjoe)
+
+</div>
+
+---
+
+## Connect
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-web3.kaveyjoe%40gmail.com-6e5494?style=for-the-badge&logo=gmail&logoColor=white)](mailto:web3.kaveyjoe@gmail.com)
+[![X](https://img.shields.io/badge/X-%40kaveyjoe-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kaveyjoe)
+[![Instagram](https://img.shields.io/badge/Instagram-%40kaveyjoe-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kaveyjoe)
+[![HackenProof](https://img.shields.io/badge/HackenProof-KAVEYJOE-00b3a4?style=for-the-badge&logo=hackthebox&logoColor=white)](https://hackenproof.com/hackers/KAVEYJOE)
+[![NIRVQ](https://img.shields.io/badge/NIRVQ-%40nirvqHQ-2c5364?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nirvqHQ)
+
+<br />
+
+*Open to security reviews, competitive audits, and collaborations*
+*on post-quantum and Sui Move security.*
+*If you have a codebase, I would rather test it than talk about it.*
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02080D,55:0f2a2e,100:0d9488&height=120&section=footer" alt="" width="100%" />
