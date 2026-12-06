@@ -1,18 +1,20 @@
 <!-- ============================================================
   @kaveyjoe — Bibek Kandel
-  Smart Contract Auditor · Security Researcher
-  Founder, NIRVQ & SUIZERO
+  Smart Contract Auditor · Bug Bounty Hunter · Security Researcher
+  Go (Golang) Specialist · Founder, NIRVQ & SUIZERO
   ============================================================ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02080D,55:0f2a2e,100:0d9488&height=180&section=header&animation=fadeIn" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02080D,55:0f2a2e,100:0d9488&height=170&section=header&animation=fadeIn" alt="" width="100%" />
+
+<img src="https://avatars.githubusercontent.com/u/140043903?v=4" alt="Bibek Kandel" width="130" height="130" />
 
 # Bibek Kandel
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=640&lines=Smart+Contract+Auditor;Bug+Bounty+Hunter;Security+Researcher;Cybersecurity+%26+Quantum+Security;Founder+%7C+NIRVQ+%26+SUIZERO;Proof+First.+Severity+Honestly." alt="Smart Contract Auditor · Bug Bounty Hunter · Security Researcher · Cybersecurity · Quantum Security · Founder, NIRVQ & SUIZERO" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=680&lines=Smart+Contract+Auditor;Bug+Bounty+Hunter;Security+Researcher;Go+%28Golang%29+Specialist;Cybersecurity+%26+Quantum+Security;Founder+%7C+NIRVQ+%26+SUIZERO" alt="Smart Contract Auditor · Bug Bounty Hunter · Security Researcher · Go Specialist" />
 
-**@kaveyjoe — Nepal**
+**@kaveyjoe · Nepal**
 
 [![GitHub followers](https://img.shields.io/github/followers/kaveyjoe?style=flat-square&logo=github&logoColor=white&color=0f2027)](https://github.com/kaveyjoe)
 [![X](https://img.shields.io/badge/X-%40kaveyjoe-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/kaveyjoe)
@@ -26,40 +28,43 @@
 
 <div align="center">
 
-> I audit smart contracts and build security tooling — and I prove findings
-> instead of asserting them: fork and simnet tests, exact measurements,
-> and honest severity.
+> I audit smart contracts, hunt live bugs, and build security tooling —
+> with a focus on the findings that actually matter.
 
 </div>
 
+---
+
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="62%" valign="top">
 
-### About
+## About Me
 
 Smart contract auditor, bug bounty hunter, and security researcher
 working from Nepal — into cybersecurity, quantum security, and
-whatever else breaks in interesting ways. My work is in Solidity
-and Rust, with Sui Move tooling and Clarity review work — focused
-on the findings that actually matter: direct theft, permanent
-freezing of funds, and insolvency.
+whatever else breaks in interesting ways.
 
-I don't inflate results. If a lead dies on testing, it is dropped
-and the downgrade is stated plainly.
+**Specialized in Go (Golang)** — for backend systems, security
+tooling, and high-performance services — alongside Solidity and
+Rust, with Sui Move tooling and Clarity review work.
+
+My focus is the findings that actually matter: direct theft,
+permanent freezing of funds, and insolvency.
 
 </td>
-<td width="40%" valign="top">
+<td width="38%" valign="top">
 
-### Quick Facts
+## At a Glance
 
 | | |
 |---|---|
-| **Location** | Nepal 🇳🇵 |
-| **Focus** | Smart contracts · Bug bounties · Cybersecurity · Quantum security |
-| **Building** | [NIRVQ](https://nirvqhq.github.io/nirvq-website/) |
-| **Also founder of** | [SUIZERO](https://suizero.xyz) |
-| **Open to** | Security reviews & audits |
+| 📍 **Location** | Nepal 🇳🇵 |
+| 🎯 **Focus** | Smart contracts · Bug bounties · Cybersecurity · Quantum security |
+| 💻 **Speciality** | **Go (Golang)** |
+| 🚀 **Building** | [NIRVQ](https://nirvqhq.github.io/nirvq-website/) |
+| 🏗️ **Also founder of** | [SUIZERO](https://suizero.xyz) |
+| 🤝 **Open to** | Security reviews & audits |
 
 </td>
 </tr>
@@ -67,7 +72,7 @@ and the downgrade is stated plainly.
 
 ---
 
-## Focus
+## What I Do
 
 <table>
 <tr>
@@ -75,16 +80,32 @@ and the downgrade is stated plainly.
 
 #### 🔐 Smart Contract Audits
 Solidity & Rust reviews — reentrancy, access control,
-arithmetic, and protocol logic, tested on fork and simnet
-before anything is called a finding.
+arithmetic, and protocol logic.
 
 </td>
 <td width="50%" valign="top">
 
-#### 🏆 Competitive Audits
-HackenProof verified researcher, competing where
-findings are graded in public and severity is decided
-by evidence, not by reading alone.
+#### 🎯 Bug Bounty Hunting
+Hunting live systems, not just audit reports — finding
+the bugs that matter before someone else does.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🐹 Go (Golang) — Speciality
+Backend systems, security tooling, and high-performance
+services in Go. The language I reach for when something
+needs to be fast, concurrent, and reliable.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🛡️ Cybersecurity & Quantum
+Cybersecurity end to end, and quantum security in
+particular — what breaks when quantum computing arrives,
+and how to build systems that survive it.
 
 </td>
 </tr>
@@ -106,24 +127,6 @@ algorithm breaks.
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🎯 Bug Bounty Hunting
-Hunting live systems, not just audit reports — finding
-the bugs that matter before someone else does, and
-proving them with a working exploit, not a theory.
-
-</td>
-<td width="50%" valign="top">
-
-#### 🛡️ Cybersecurity & Quantum
-Cybersecurity end to end, and quantum security in
-particular — what breaks when quantum computing arrives,
-and how to build systems that survive it.
-
-</td>
-</tr>
 </table>
 
 ---
@@ -140,18 +143,10 @@ and how to build systems that survive it.
 
 Seal data once and prove it secret for **30+ years**.
 
-</div>
-
-<div align="center">
-
 ![ML-KEM-768](https://img.shields.io/badge/ML--KEM--768-0d9488?style=for-the-badge)
 ![HQC-192](https://img.shields.io/badge/HQC--192-0f2027?style=for-the-badge)
 ![Symmetric Anchor](https://img.shields.io/badge/Symmetric_Anchor-2c5364?style=for-the-badge)
 ![HKDF-SHA-384](https://img.shields.io/badge/HKDF--SHA--384-0f2027?style=for-the-badge)
-
-</div>
-
-<div align="center">
 
 A three-input combiner — **ML-KEM-768 + HQC-192 + a symmetric anchor** —
 so a single algorithm break is designed to be an event, not a breach.
@@ -168,24 +163,13 @@ so a single algorithm break is designed to be an event, not a breach.
 
 ---
 
-## How I Work
-
-| | |
-|---|---|
-| **Reproduce** | A candidate is not a finding until a fork or simnet test shows it — with exact numbers. |
-| **Measure** | Overcharge, excess seized, LTV, coverage — stated as measured, not estimated. |
-| **Grade honestly** | Critical means direct theft, permanent freezing, or insolvency. |
-| **Don't inflate** | No invented traction, customers, revenue, or readiness. Gaps are named as gaps. |
-
----
-
-## Stack
+## Languages & Tools
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=solidity,rust,python,js,github,git,linux&theme=dark)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=go,solidity,rust,python,js,github,git,linux&theme=dark)](https://skillicons.dev)
 
-**Solidity · Rust · Move (Sui) · Python · JavaScript**
+**Go (Golang) · Solidity · Rust · Move (Sui) · Python · JavaScript**
 
 Reviewed: Clarity (Stacks) · Background: Civil Engineering ·
 Certifications in Solidity & Rust Smart Contract Security
@@ -222,7 +206,6 @@ Certifications in Solidity & Rust Smart Contract Security
 <div align="center">
 
 [![HackenProof — Verified Security Researcher, KYC verified](https://img.shields.io/badge/HackenProof-Verified_Security_Researcher,_KYC_verified-00b3a4?style=for-the-badge&logo=hackthebox&logoColor=white)](https://hackenproof.com/hackers/KAVEYJOE)
-
 [![Sherlock](https://img.shields.io/badge/Sherlock-7C3AED?style=for-the-badge&logo=sherlock&logoColor=white)](https://audits.sherlock.xyz/watson/kaveyjoe)
 [![Code4rena](https://img.shields.io/badge/Code4rena-111111?style=for-the-badge&logo=code4rena&logoColor=white)](https://code4rena.com/@kaveyjoe)
 
