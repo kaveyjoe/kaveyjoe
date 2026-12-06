@@ -33,6 +33,9 @@
 
 </div>
 
+![Bug hunt — animated, a bug walking across the page while a search bar hunts it](bug-hunt.svg)
+
+
 ---
 
 <table>
@@ -61,8 +64,8 @@ permanent freezing of funds, and insolvency.
 |---|---|
 | 📍 **Location** | Nepal 🇳🇵 |
 | 🎯 **Focus** | Smart contracts · Bug bounties · Cybersecurity · Quantum security |
-| 🚀 **Building** | [NIRVQ](https://nirvqhq.github.io/nirvq-website/) |
-| 🏗️ **Also founder of** | [SUIZERO](https://suizero.xyz) |
+| 🚀 **Building** | [NIRVQ](https://nirvqhq.github.io/nirvq-website/) — post-quantum data sealing |
+| 🏗️ **Also founder of** | [SUIZERO](https://suizero.xyz) — Sui blockchain explorer |
 | 🤝 **Open to** | Security reviews & audits |
 
 </td>
